@@ -14,6 +14,7 @@ Use this folder to deep-dive into each tool, process, and data flow used in the 
 - [08_dashboard_observability.md](08_dashboard_observability.md)
 - [09_docker_orchestration_runtime.md](09_docker_orchestration_runtime.md)
 - [10_data_engineering_techniques.md](10_data_engineering_techniques.md)
+- [11_run_project_in_vscode.md](11_run_project_in_vscode.md)
 
 ## Reading Order Recommendation
 
@@ -22,3 +23,4 @@ Use this folder to deep-dive into each tool, process, and data flow used in the 
 3. Review reliability docs (RabbitMQ and retry worker).
 4. Review storage docs (PostgreSQL and Parquet).
 5. Finish with dashboard observability and techniques summary.
+6. Use the VS Code run guide for daily operations.
