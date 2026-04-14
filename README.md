@@ -58,6 +58,7 @@ Detailed tool, technique, database, and flow documentation is available in `read
 - [Dashboard and observability](readme_docs/08_dashboard_observability.md)
 - [Docker orchestration runtime](readme_docs/09_docker_orchestration_runtime.md)
 - [Data engineering techniques](readme_docs/10_data_engineering_techniques.md)
+- [Run project in VS Code](readme_docs/11_run_project_in_vscode.md)
 
 ## Project Structure
 
@@ -77,7 +78,8 @@ Detailed tool, technique, database, and flow documentation is available in `read
 │   ├── 07_parquet_archival.md
 │   ├── 08_dashboard_observability.md
 │   ├── 09_docker_orchestration_runtime.md
-│   └── 10_data_engineering_techniques.md
+│   ├── 10_data_engineering_techniques.md
+│   └── 11_run_project_in_vscode.md
 ├── requirements.txt
 ├── docker/
 │   └── docker-compose.yml
