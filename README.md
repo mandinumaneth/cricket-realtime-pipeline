@@ -43,26 +43,6 @@ Real-time IPL ball-by-ball ingestion and analytics pipeline using Cricbuzz API, 
 STREAMLIT DASHBOARD (dashboard.py)
 Reads PostgreSQL every 5s for score, worm chart, ball feed, player stats, and pipeline health.
 ```
-
-## Tech Stack
-
-| Tool            |         Version | Role                                 |
-| --------------- | --------------: | ------------------------------------ |
-| Python          |           3.11+ | Runtime                              |
-| Apache Kafka    |    Docker image | Event streaming backbone             |
-| RabbitMQ        | 3.13-management | Dead letter queue for invalid events |
-| PostgreSQL      |              16 | Operational store                    |
-| Zookeeper       |         bundled | Kafka metadata coordination          |
-| streamlit       |          1.41.1 | Live dashboard                       |
-| kafka-python-ng |           2.2.3 | Kafka producer/consumer client       |
-| pika            |           1.3.2 | RabbitMQ AMQP client                 |
-| psycopg2-binary |          2.9.10 | PostgreSQL driver                    |
-| pandas          |           2.2.3 | Data processing                      |
-| pyarrow         |          18.1.0 | Parquet read/write                   |
-| altair          |           5.5.0 | Run worm charting                    |
-| requests        |          2.32.3 | Cricbuzz API calls                   |
-| python-dotenv   |           1.0.1 | Environment config loading           |
-
 ## Documentation Guides
 
 Detailed tool, technique, database, and flow documentation is available in `readme_docs/`:
