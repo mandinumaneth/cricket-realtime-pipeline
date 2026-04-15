@@ -43,6 +43,7 @@ Real-time IPL ball-by-ball ingestion and analytics pipeline using Cricbuzz API, 
 STREAMLIT DASHBOARD (dashboard.py)
 Reads PostgreSQL every 5s for score, worm chart, ball feed, player stats, and pipeline health.
 ```
+
 ## Documentation Guides
 
 Detailed tool, technique, database, and flow documentation is available in `readme_docs/`:
@@ -59,6 +60,7 @@ Detailed tool, technique, database, and flow documentation is available in `read
 - [Docker orchestration runtime](readme_docs/09_docker_orchestration_runtime.md)
 - [Data engineering techniques](readme_docs/10_data_engineering_techniques.md)
 - [Run project in VS Code](readme_docs/11_run_project_in_vscode.md)
+- [Operational runbook](RUNBOOK.md)
 
 ## Project Structure
 
