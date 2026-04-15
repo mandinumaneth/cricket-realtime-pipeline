@@ -24,3 +24,7 @@ Use this folder to deep-dive into each tool, process, and data flow used in the 
 4. Review storage docs (PostgreSQL and Parquet).
 5. Finish with dashboard observability and techniques summary.
 6. Use the VS Code run guide for daily operations.
+
+## Operations
+
+- [Operational runbook](../RUNBOOK.md)
